@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nocturne Street - Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>NOCTURNE STREET</h1>
+    <p>Gothic Streetwear, Shirts, Sweatshirts, Belts & Shoes</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <section class="box">
+      <h2>Contact Info</h2>
+      <ul>
+        <li><b>Address:</b> Street 7, Fashion Market, Faisalabad</li>
+        <li><b>Email:</b> <a href="mailto:support@nocturnestreet.com" style="color: #ff4444;">support@nocturnestreet.com</a></li>
+        <li><b>Phone:</b> +92 300 1234567</li>
+      </ul>
+    </section>
+
+    <section class="box">
+      <h2>Send a Message or Order Request</h2>
+      <div class="form-area">
+        <form method="POST" action="#">
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name"><br>
+
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email"><br>
+
+          <label for="product">Item:</label><br>
+          <select id="product" name="product">
+            <option value="shirt">Skull Oversized Shirt</option>
+            <option value="sweatshirt">Shadow Fleece Sweatshirt</option>
+            <option value="belt">Spike Chain Belt</option>
+            <option value="shoes">Nightfall Chunky Boots</option>
+          </select><br>
+
+          <p>Size:</p>
+          <input type="radio" id="s" name="size" value="S">
+          <label for="s">S</label>
+          <input type="radio" id="m" name="size" value="M">
+          <label for="m">M</label>
+          <input type="radio" id="l" name="size" value="L">
+          <label for="l">L</label>
+          <input type="radio" id="xl" name="size" value="XL">
+          <label for="xl">XL</label>
+          <br><br>
+
+          <p>Extras:</p>
+          <input type="checkbox" id="sticker" name="extra" value="Stickers">
+          <label for="sticker">Free Stickers</label><br>
+          <input type="checkbox" id="bag" name="extra" value="Gift Bag">
+          <label for="bag">Black Gift Bag</label>
+          <br><br>
+
+          <label for="msg">Message / Address:</label><br>
+          <textarea id="msg" name="msg" rows="4" cols="35"></textarea><br>
+
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>Nocturne Streetwear | Made by: Member 1 Name, Member 2 Name, Member 3 Name</p>
+  </footer>
+
+</body>
+</html>
